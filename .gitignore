@@ -3,6 +3,7 @@ node_modules/
 dist/
 
 # Nested independent repos
+baby/
 gaffer/
 horizon/
 morning/backend/

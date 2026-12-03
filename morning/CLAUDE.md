@@ -19,7 +19,7 @@
 - If the frontend suddenly shows everything as unavailable after a deploy, check that both env vars still match
 
 ## Dev tooling
-- For browser screenshots/testing, use Playwright — chromium-cli isn't available locally
+- For browser screenshots/testing, use the Playwright MCP server (configured in `.mcp.json`; `mcp__playwright__*` tools open a visible browser window that both Paul and Claude can use). Start the frontend with `npm run dev` in `frontend/` (http://localhost:5173) and the backend with `npm run dev` in `backend/` (port 3001) first. chromium-cli isn't available locally. Snapshots/logs go to `.playwright-mcp/` (gitignored)
 
 ## Known issues / gotchas
 
